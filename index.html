@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پورتفولیوی تیم Neon</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="nav-logo">
+                <a href="#home"><span class="logo-text">Neon</span></a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">خانه</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">درباره ما</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#expertise" class="nav-link">تخصص‌ها</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">پروژه‌ها</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">تماس</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="greeting">سلام، ما تیم</span>
+                        <span class="name">Neon</span>
+                        <span class="role">توسعه از اول تا آخر</span>
+                    </h1>
+                    <p class="hero-description">
+                        با تخصص در طراحی رابط کاربری، توسعه فرانت‌اند و بک‌اند، مفاهیم شبکه و توسعه اپلیکیشن موبایل، ما راه‌حل‌های دیجیتال جامع و کارآمد خلق می‌کنیم.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">مشاهده پروژه‌ها</a>
+                        <a href="#contact" class="btn btn-outline">تماس با ما</a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="assets/images/profile.jpg" alt="Profile" class="profile-img">
+                        <div class="image-decoration"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>اسکرول کنید</span>
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">درباره ما</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        ما یک تیم توسعه‌دهنده تمام‌پشته با اشتیاق به ایجاد راه‌حل‌های دیجیتال نوآورانه هستیم. با درک عمیق از کل چرخه حیات توسعه نرم‌افزار، از طراحی اولیه تا پیاده‌سازی و استقرار، ما قادر به تبدیل ایده‌های پیچیده به محصولات کاربردی و زیبا هستیم.
+                    </p>
+                    <p>
+                        تخصص ما شامل طراحی رابط کاربری و تجربه کاربری، توسعه فرانت‌اند با فریم‌ورک‌های مدرن، ساخت APIهای قدرتمند در بک‌اند، و درک عمیق مفاهیم شبکه و امنیت است. همچنین در توسعه اپلیکیشن‌های موبایل اندروید تجربه داریم.
+                    </p>
+                    <p>
+                        ما به یادگیری مداوم و به‌روز نگه داشتن دانش خود در زمینه‌های مختلف تکنولوژی اعتقاد داریم و همیشه به دنبال چالش‌های جدید برای گسترش مهارت‌هایمان هستیم.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="assets/images/about.jpg" alt="About Us">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="expertise">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">تخصص‌ها</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="expertise-content">
+                <div class="expertise-card">
+                    <div class="card-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="card-title">طراحی UI/UX</h3>
+                    <p class="card-description">
+                        طراحی رابط‌های کاربری جذاب و تجربه‌های کاربری روان با تمرکز بر نیازهای کاربران و اهداف کسب‌وکار.
+                    </p>
+                    <div class="card-skills">
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Adobe XD</span>
+                        <span class="skill-tag">Prototyping</span>
+                    </div>
+                </div>
+                <div class="expertise-card">
+                    <div class="card-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="card-title">توسعه فرانت‌اند</h3>
+                    <p class="card-description">
+                        ساخت رابط‌های کاربری مدرن و واکنش‌گرا با بهترین شیوه‌های توسعه و بهینه‌سازی عملکرد.
+                    </p>
+                    <div class="card-skills">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Vue.js</span>
+                        <span class="skill-tag">TypeScript</span>
+                    </div>
+                </div>
+                <div class="expertise-card">
+                    <div class="card-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 class="card-title">توسعه بک‌اند</h3>
+                    <p class="card-description">
+                        طراحی و پیاده‌سازی APIهای قدرتمند و مقیاس‌پذیر با معماری‌های مدرن و امنیت بالا.
+                    </p>
+                    <div class="card-skills">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                    </div>
+                </div>
+                <div class="expertise-card">
+                    <div class="card-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 class="card-title">مفاهیم شبکه</h3>
+                    <p class="card-description">
+                        درک عمیق پروتکل‌های شبکه، معماری‌های توزیع‌شده و امنیت در لایه‌های مختلف برنامه.
+                    </p>
+                    <div class="card-skills">
+                        <span class="skill-tag">HTTP/HTTPS</span>
+                        <span class="skill-tag">REST API</span>
+                        <span class="skill-tag">WebSocket</span>
+                    </div>
+                </div>
+                <div class="expertise-card">
+                    <div class="card-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="card-title">توسعه اندروید</h3>
+                    <p class="card-description">
+                        ساخت اپلیکیشن‌های بومی اندروید با رابط کاربری روان و عملکرد بهینه.
+                    </p>
+                    <div class="card-skills">
+                        <span class="skill-tag">Kotlin</span>
+                        <span class="skill-tag">Jetpack Compose</span>
+                        <span class="skill-tag">Android SDK</span>
+                    </div>
+                </div>
+                <div class="expertise-card">
+                    <div class="card-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="card-title">مدیریت داده</h3>
+                    <p class="card-description">
+                        طراحی پایگاه‌های داده بهینه و استراتژی‌های مدیریت داده برای برنامه‌های مقیاس‌پذیر.
+                    </p>
+                    <div class="card-skills">
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Redis</span>
+                        <span class="skill-tag">GraphQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">پروژه‌ها</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">همه</button>
+                <button class="filter-btn" data-filter="web">وب</button>
+                <button class="filter-btn" data-filter="mobile">موبایل</button>
+                <button class="filter-btn" data-filter="fullstack">تمام‌پشته</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="fullstack">
+                    <div class="project-image">
+                        <img src="assets/images/project1.jpg" alt="Project 1">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-link"></i></a>
+                            <a href="#" class="project-details"><i class="fas fa-info-circle"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">پلتفرم مدیریت محتوا</h3>
+                        <p class="project-description">
+                            یک پلتفرم جامع برای مدیریت و انتشار محتوا با ویژگی‌های پیشرفته و رابط کاربری مدرن.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <img src="assets/images/project2.jpg" alt="Project 2">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-link"></i></a>
+                            <a href="#" class="project-details"><i class="fas fa-info-circle"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">اپلیکیشن سفارش غذا</h3>
+                        <p class="project-description">
+                            اپلیکیشن اندروید برای سفارش غذا با رابط کاربری جذاب و پرداخت آنلاین امن.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Kotlin</span>
+                            <span class="tech-tag">Jetpack Compose</span>
+                            <span class="tech-tag">Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="assets/images/project3.jpg" alt="Project 3">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-link"></i></a>
+                            <a href="#" class="project-details"><i class="fas fa-info-circle"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">داشبورد تحلیلی</h3>
+                        <p class="project-description">
+                            داشبورد پیشرفته برای تحلیل داده‌ها با نمودارهای تعاملی و گزارش‌گیری سفارشی.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">D3.js</span>
+                            <span class="tech-tag">Python</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="fullstack">
+                    <div class="project-image">
+                        <img src="assets/images/project4.jpg" alt="Project 4">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-link"></i></a>
+                            <a href="#" class="project-details"><i class="fas fa-info-circle"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">سیستم مدیریت فروشگاه</h3>
+                        <p class="project-description">
+                            راهکار کامل برای مدیریت فروشگاه‌های آنلاین با امکانات پرداخت، مدیریت موجودی و تحلیل فروش.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">GraphQL</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">تماس با ما</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>همکاری را شروع کنیم</h3>
+                    <p>
+                        ما همیشه به دنبال پروژه‌های جذاب و چالش‌برانگیز هستیم. اگر ایده‌ای دارید یا به تیم توسعه‌دهنده نیاز دارید، با ما تماس بگیرید.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>ایمیل</h4>
+                                <p>sadeghox@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>تلفن</h4>
+                                <p dir="ltr">+98 901 738 2848</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>موقعیت</h4>
+                                <p>تهران، ایران</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <h4>شبکه‌های اجتماعی</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="نام و نام خانوادگی" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="ایمیل" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="موضوع" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="پیام شما" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">ارسال پیام</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#home"><span class="logo-text">Neon</span></a>
+                </div>
+                <div class="footer-text">
+                    <p>&copy; 2023 تمام حقوق محفوظ است. طراحی و توسعه توسط تیم Neon</p>
+                </div>
+                <div class="footer-socials">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
